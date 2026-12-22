@@ -11,3 +11,7 @@ applied to a **real Laravel project with a genuine composer.lock**.
 4. Follow the accompanying Traditional Chinese beginner's manual for TC-01...TC-07.
 
 Do not publish real company code, credentials, or logs in this public demonstration.
+
+## Security CI P0 · 2026-12-22
+
+Caller workflow 涵蓋對 main 的 PR、main push、手動及每日 21:23 UTC（台北次日 05:23）完整掃描。新版驗收時，將 Caller 引用改為核准發布的中央 commit SHA，並在 Actions Summary 確認中央和 Caller 兩個 SHA。完整報告位於執行紀錄的 `security-ci-report` Artifact。
