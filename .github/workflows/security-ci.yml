@@ -15,4 +15,4 @@ permissions:
 jobs:
   security-gate:
     # REQUIRED: replace wenweii with your GitHub Owner name.
-    uses: wenweii/security-ci/.github/workflows/laravel-security-required.yml@main
+    uses: wenweii/security-ci/.github/workflows/laravel-security-required.yml@787261fa5441c8cfcfbaafacf2db1e6d03cd20d7
