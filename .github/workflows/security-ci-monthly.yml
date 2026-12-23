@@ -1,0 +1,16 @@
+name: Laravel Security Monthly Review
+
+on:
+  schedule:
+    - cron: '17 2 1 * *' # 10:17 Asia/Taipei on the first of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  monthly-review:
+    uses: wenweii/security-ci/.github/workflows/laravel-security-monthly.yml@9c46c6ef7953005137f66af0e18a2a1e08af7129
+    with:
+      review-branch: ${{ github.event.repository.default_branch }}
