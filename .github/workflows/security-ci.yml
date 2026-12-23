@@ -14,5 +14,13 @@ permissions:
 
 jobs:
   security-gate:
-    # REQUIRED: replace wenweii with your GitHub Owner name.
-    uses: wenweii/security-ci/.github/workflows/laravel-security-required.yml@40a0c3752d3d69f526f1e927a177c258f35341f2
+    uses: wenweii/security-ci/.github/workflows/laravel-security-required.yml@9c46c6ef7953005137f66af0e18a2a1e08af7129
+
+  monthly-review-preview:
+    if: github.event_name == 'workflow_dispatch'
+    permissions:
+      contents: read
+      actions: read
+    uses: wenweii/security-ci/.github/workflows/laravel-security-monthly.yml@9c46c6ef7953005137f66af0e18a2a1e08af7129
+    with:
+      review-branch: security-ci-p0
